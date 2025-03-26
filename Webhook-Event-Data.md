@@ -42,7 +42,7 @@ Different events: "conversation-start", "conversation-closed"
 }
 ```
 ## Voice Structure
-Different events: "call-start", "call-end", "call-analyzed", "call_inbound"
+Different events: "call-start", "call-end", "call-analyzed", "call-inbound"
 ```json
 {
     "event": "call-ended",
