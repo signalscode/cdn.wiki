@@ -119,6 +119,6 @@ If metadata or custom variables are empty they will be omitted from the webhook 
 }
 ```
 
-Speak during execution (after 2 seconds say something): True/False
+**Speak during execution (after waiting for 2 seconds say something)**: True/False
 
-Speak after execution: True/False
+**Speak after execution**: True/False
