@@ -93,7 +93,7 @@ If metadata or custom variables are empty they will be omitted from the webhook 
 ### Custom Functions/Triggers
 **Name of Trigger**: "email-send"
 
-**Description**: "..." -> Informs action
+**Description**: "Check for user gathered data after asking for both name and email address" -> Informs action
 
 **Webhook URL**: "{webhook_url}"
 
@@ -106,11 +106,11 @@ If metadata or custom variables are empty they will be omitted from the webhook 
     "properties": {
         "name": {
             "type": "string",
-            "description": "First answer after finishing intro set of questions. Should be the name of the user."
+            "description": "The name of the current user."
         },
         "email": {
             "type": "string",
-            "description": "Second answer after finishing intro set of questions. Email address of the current user."
+            "description": "Email address of the current user."
         }
     },
     "required": [
