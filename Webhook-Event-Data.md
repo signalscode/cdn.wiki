@@ -31,7 +31,7 @@ Different events: "conversation-start", "conversation-closed"
         }
         "started_at": "1972-01-01T00:00:00Z"
     },
-    "company" {
+    "company": {
         "name": "",
         "domain": "",
         "hq_location": "",
@@ -77,7 +77,7 @@ Different events: "call-start", "call-end", "call-analyzed", "call_inbound"
         },
         "opt_out_sensitive_data": false
     },
-    "company" {
+    "company": {
         "name": "",
         "domain": "",
         "hq_location": "",
@@ -102,14 +102,20 @@ If metadata or custom variables are empty they will be omitted from the webhook 
 **Parameters (Optional)**:
 ```json
 {
-    "name" {
-        "field": "first_name",
-        "description": "First answer after finishing intro set of questions"
+    "type": "object",
+    "properties": {
+        "name": {
+            "type": "string",
+            "description": "First answer after finishing intro set of questions. Should be the name of the user."
+        },
+        "email": {
+            "type": "string",
+            "description": "Second answer after finishing intro set of questions. Email address of the current user."
+        }
     },
-    "email" {
-        "field": "email_address",
-        "description": "Second answer after finishing intro set of questions"
-    }
+    "required": [
+        "email"
+    ]
 }
 ```
 
