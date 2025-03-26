@@ -1,5 +1,6 @@
 # Event Structure
 ## Web Chat Structure
+Different events: "conversation-start", "conversation-closed"
 ```json
 {
     "event": "conversation-closed",
@@ -21,11 +22,27 @@
             "meeting_scheduled": "example3@example.com",
             "meeting_scheduled_user_id": 3
         },
+        "extracted_variables": {
+            "name": "Susan",
+            "email": "susan@example.com",
+            "phone": "+1234567890",
+            "company": "Example Inc.",
+            "title": "VP of Sales"
+        }
         "started_at": "1972-01-01T00:00:00Z"
+    },
+    "company" {
+        "name": "",
+        "domain": "",
+        "hq_location": "",
+        "annual_revenue": 0,
+        "employee_count": 0,
+        "icp": false
     }
 }
 ```
 ## Voice Structure
+Different events: "call-start", "call-end", "call-analyzed", "call_inbound"
 ```json
 {
     "event": "call-ended",
@@ -39,7 +56,7 @@
         "call_end_time": "1972-01-01T00:00:00Z",
         "call_status": "completed",
         "metadata": {},
-        "custom_variables": {
+        "extracted_variables": {
             "name": "Susan",
             "email": "susan@example.com",
             "phone": "+1234567890",
@@ -59,7 +76,43 @@
             "lead_time_minutes": 10
         },
         "opt_out_sensitive_data": false
+    },
+    "company" {
+        "name": "",
+        "domain": "",
+        "hq_location": "",
+        "annual_revenue": 0,
+        "employee_count": 0,
+        "icp": false
     }
 }
 ```
 If metadata or custom variables are empty they will be omitted from the webhook event payload
+
+
+### Custom Functions/Triggers
+**Name of Trigger**: "email-send"
+
+**Description**: "..." -> Informs action
+
+**Webhook URL**: "{webhook_url}"
+
+**Timeout**: 120000
+
+**Parameters (Optional)**:
+```json
+{
+    "name" {
+        "field": "first_name",
+        "description": "First answer after finishing intro set of questions"
+    },
+    "email" {
+        "field": "email_address",
+        "description": "Second answer after finishing intro set of questions"
+    }
+}
+```
+
+Speak during execution (after 2 seconds say something): True/False
+
+Speak after execution: True/False
