@@ -49,7 +49,7 @@
         "disconnect_reason": "user_hangup",
         "transcript": "...",
         "transcript_object": [ [Object], ...],
-        "transcript_with_tool_calls": [ [Object], [Object], ... ]
+        "transcript_with_tool_calls": [ [Object], [Object], ... ],
         "meeting_event": {
             "id": 123,
             "name": "...",
