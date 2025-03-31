@@ -91,6 +91,7 @@ Different events: "conversation-start", "conversation-closed"
         "icp": false
     }
 }
+Contact will be omitted from the data if the conversation was not with a new/current contact in Signals.
 ```
 ## Voice Structure
 Different events: "call-start", "call-end", "call-analyzed", "call-inbound"
