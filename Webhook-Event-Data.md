@@ -1,6 +1,6 @@
 # Event Structure
 ## Web Chat Structure
-Different events: "conversation-start", "conversation-closed"
+Different events: "conversation-start", "conversations-closed"
 ```json
 {
     "event": "conversation-closed",
