@@ -94,7 +94,7 @@ Different events: "conversation-start", "conversations-closed"
 ```
 Contact will be omitted from the data if the conversation was not with a new/current contact in Signals.
 ## Voice Structure
-Different events: "call-start", "call-end", "call-analyzed", "call-inbound"
+Different events: "call-start", "call-end", "call-analyzed"
 ```json
 {
     "event": "call-ended",
@@ -127,11 +127,20 @@ Different events: "call-start", "call-end", "call-analyzed", "call-inbound"
             "duration_minutes": 120,
             "lead_time_minutes": 10
         },
-        "opt_out_sensitive_data": false
+        "opt_out_sensitive_data": false,
+        "call_analysis": {
+            "call_summary": "...",
+            "in_voicemail": false,
+            "user_sentiment": "...",
+            "call_successful": true,
+            "custom_analysis_data": {
+                "failed_qualified_question": ""
+            }
+        }
     },
     "company": {
-        "name": "",
-        "domain": "",
+        "name": "Example Name",
+        "domain": "example.com",
         "hq_location": "",
         "annual_revenue": 0,
         "employee_count": 0,
