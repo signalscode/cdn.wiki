@@ -94,10 +94,10 @@ Different events: "conversation-start", "conversations-closed"
 ```
 Contact will be omitted from the data if the conversation was not with a new/current contact in Signals.
 ## Voice Structure
-Different events: "call-start", "call-end", "call-analyzed"
+Different events: "call_started", "call_ended", "call_analyzed"
 ```json
 {
-    "event": "call-ended",
+    "event": "call_ended",
     "call": {
         "call_type": "phone",
         "call_direction": "outbound",
