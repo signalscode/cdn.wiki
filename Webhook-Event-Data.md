@@ -99,14 +99,14 @@ Different events: "call_started", "call_ended", "call_analyzed"
 {
     "event": "call_ended",
     "call": {
-        "call_type": "phone",
+        "call_type": "phone_call",
         "call_direction": "outbound",
         "from_number": "+1234567890",
         "to_number": "+1234567890",
         "call_duration": 120,
         "call_start_time": "1972-01-01T00:00:00Z",
         "call_end_time": "1972-01-01T00:00:00Z",
-        "call_status": "completed",
+        "call_status": "ended",
         "metadata": {},
         "extracted_variables": {
             "name": "Susan",
